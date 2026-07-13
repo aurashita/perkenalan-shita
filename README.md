@@ -6,3 +6,4 @@
 - ***Ekspektasi dari PKL:*** Menambah pengalaman, mengasah kemampuan, serta menambah ilmu yang berguna bagi masa depan.
 - ***Hobi:*** Menonton film dan menggambar
 
+<img src="ya2.jpeg" width="200">
