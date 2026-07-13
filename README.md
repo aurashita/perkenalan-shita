@@ -1,7 +1,8 @@
 # Perkenalan
 
-- ***Nama:*** Aura Shita Prameswari
+- ***Nama:*** Aura Shita Prameswari (biasa dipanggil shita)
 - ***Kelas:*** XII RPL 1
 - ***Umur:*** 17 tahun
-- ***Tanggal Lahir:*** 29 Maret 2009
 - ***Ekspektasi dari PKL:*** Menambah pengalaman, mengasah kemampuan, serta menambah ilmu yang berguna bagi masa depan.
+- ***Hobi:*** Menonton film dan menggambar
+
