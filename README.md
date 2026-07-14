@@ -9,4 +9,4 @@
 <img src="ya2.jpeg" width="200">
 
 sekian perkenalan saya!
-
+* Hobi: Ngoding sampai pagi
